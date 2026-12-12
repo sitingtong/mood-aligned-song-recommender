@@ -129,4 +129,4 @@ Original course project (2025): Isabel Liu, Siting Tong, and Kareem Elgohry. The
 
 Portfolio revision (December 2026): the code was reorganized; preprocessing was moved inside cross-validation; model selection was standardized; the recommender was rebuilt around the selected model; and reproducibility documentation and tests were added. The original course report recorded 79.71% test accuracy and 0.9541 macro ROC-AUC for Random Forest. The revised evaluation reports 77.54% and 0.9513, respectively, under the revised protocol. The two sets of results should not be conflated.
 
-The portfolio revision was prepared with AI-assisted code refactoring and documentation. The original team project and the revised analysis are credited separately. The dataset is credited to its Kaggle uploader, musicblogger. No affiliation with Spotify is implied.
+The original team project and the revised analysis are credited separately. The dataset is credited to its Kaggle uploader, musicblogger. No affiliation with Spotify is implied.
