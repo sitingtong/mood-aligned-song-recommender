@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Baseline",
+    "cv": 0.28467055879899916,
+    "cv_sd": 0.003326675557547632,
+    "params": {}
+  },
+  {
+    "name": "Logistic Regression",
+    "cv": 0.7955296080066723,
+    "cv_sd": 0.03862048795538826,
+    "params": {
+      "model__estimator__penalty": "l1"
+    }
+  },
+  {
+    "name": "KNN",
+    "cv": 0.8102418682235196,
+    "cv_sd": 0.04041992267458085,
+    "params": {
+      "model__n_neighbors": 50
+    }
+  },
+  {
+    "name": "Decision Tree",
+    "cv": 0.788323603002502,
+    "cv_sd": 0.04199989926989654,
+    "params": {
+      "model__max_depth": 10,
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 2
+    }
+  },
+  {
+    "name": "Bagged Decision Tree",
+    "cv": 0.8156130108423687,
+    "cv_sd": 0.030085121944002955,
+    "params": {
+      "model__max_features": 1.0,
+      "model__max_samples": 0.7,
+      "model__n_estimators": 10
+    }
+  },
+  {
+    "name": "Random Forest",
+    "cv": 0.8210842368640534,
+    "cv_sd": 0.027329183823850602,
+    "params": {
+      "model__max_depth": 15,
+      "model__min_samples_leaf": 2,
+      "model__min_samples_split": 10,
+      "model__n_estimators": 50
+    },
+    "test": {
+      "accuracy": 0.7753623188405797,
+      "macro_f1": 0.7565720496100242,
+      "auc": 0.951296800951448,
+      "precision": 0.7612970362970362,
+      "recall": 0.7582461892945764,
+      "confusion": [
+        [
+          36,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          24,
+          6,
+          1
+        ],
+        [
+          0,
+          10,
+          15,
+          3
+        ],
+        [
+          6,
+          1,
+          1,
+          32
+        ]
+      ],
+      "labels": [
+        "Calm",
+        "Energetic",
+        "Happy",
+        "Sad"
+      ]
+    }
+  },
+  {
+    "name": "Gradient Boosting",
+    "cv": 0.8065054211843202,
+    "cv_sd": 0.03219375386119858,
+    "params": {
+      "model__learning_rate": 0.01,
+      "model__max_depth": 3,
+      "model__n_estimators": 200
+    }
+  }
+]
